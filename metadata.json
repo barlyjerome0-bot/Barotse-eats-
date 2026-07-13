@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Barotse Eats",
+  "description": "Fresh Food, Fast Delivery. An elegant multi-role food delivery platform connecting customers, restaurants, riders, and administrators in Barotseland.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
